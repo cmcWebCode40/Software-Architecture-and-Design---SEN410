@@ -1,0 +1,133 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="E-commerce Component Diagram" id="QE6dcASxmC0EtUM9ysE1">
+    <mxGraphModel dx="1550" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=8;fontStyle=1;fontSize=14;fontColor=#000000;" value="Presentation Layer (User Interface)" vertex="1">
+          <mxGeometry height="160" width="1500" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=8;fontStyle=1;fontSize=14;fontColor=#000000;" value="Business Logic Layer" vertex="1">
+          <mxGeometry height="380" width="1500" x="40" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=8;fontStyle=1;fontSize=14;fontColor=#000000;" value="Data Access Layer" vertex="1">
+          <mxGeometry height="260" width="1500" x="40" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-4" parent="1" style="shape=component;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=13;fontStyle=1;" value="User Interface" vertex="1">
+          <mxGeometry height="80" width="220" x="660" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-5" parent="1" style="shape=component;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=13;fontStyle=1;" value="Product Management" vertex="1">
+          <mxGeometry height="90" width="220" x="120" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-6" parent="1" style="shape=component;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=13;fontStyle=1;" value="Order Processing" vertex="1">
+          <mxGeometry height="90" width="220" x="460" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-7" parent="1" style="shape=component;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=13;fontStyle=1;" value="Payment Gateway" vertex="1">
+          <mxGeometry height="90" width="220" x="800" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=12;dashed=0;" value="&lt;&lt;external system&gt;&gt;&#xa;External Payment Provider (Bank/Card Network)" vertex="1">
+          <mxGeometry height="90" width="220" x="1140" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-9" parent="1" style="shape=component;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=13;fontStyle=1;" value="Data Access Component (DAO)" vertex="1">
+          <mxGeometry height="90" width="220" x="460" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-10" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;align=center;verticalAlign=bottom;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=12;fontStyle=1;" value="Database" vertex="1">
+          <mxGeometry height="110" width="150" x="800" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="222" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-12" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontColor=#000000;fontSize=11;" value="IProductService" vertex="1">
+          <mxGeometry height="18" width="140" x="162" y="268" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-13" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-11" style="endArrow=none;html=1;strokeColor=#000000;" target="nvYneWbz7mlvLsWHYgeW-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="562" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-15" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontColor=#000000;fontSize=11;" value="IOrderService" vertex="1">
+          <mxGeometry height="18" width="140" x="502" y="268" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-16" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-14" style="endArrow=none;html=1;strokeColor=#000000;" target="nvYneWbz7mlvLsWHYgeW-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="760" y="367" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-18" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontColor=#000000;fontSize=11;" value="IPaymentService" vertex="1">
+          <mxGeometry height="18" width="120" x="680" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-19" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-17" style="endArrow=none;html=1;strokeColor=#000000;" target="nvYneWbz7mlvLsWHYgeW-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="562" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-21" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontColor=#000000;fontSize=11;" value="IDataAccess" vertex="1">
+          <mxGeometry height="18" width="140" x="502" y="618" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-22" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-20" style="endArrow=none;html=1;strokeColor=#000000;" target="nvYneWbz7mlvLsWHYgeW-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-23" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;dashed=1;" target="nvYneWbz7mlvLsWHYgeW-11" value="&lt;&lt;use&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-24" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;dashed=1;" target="nvYneWbz7mlvLsWHYgeW-14" value="&lt;&lt;use&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-25" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;dashed=1;" target="nvYneWbz7mlvLsWHYgeW-11" value="&lt;&lt;use&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-26" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;dashed=1;" target="nvYneWbz7mlvLsWHYgeW-17" value="&lt;&lt;use&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-27" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;dashed=1;" target="nvYneWbz7mlvLsWHYgeW-20" value="&lt;&lt;use&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-28" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;dashed=1;" target="nvYneWbz7mlvLsWHYgeW-20" value="&lt;&lt;use&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-29" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;dashed=1;" target="nvYneWbz7mlvLsWHYgeW-20" value="&lt;&lt;use&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-30" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;dashed=1;" target="nvYneWbz7mlvLsWHYgeW-8" value="&lt;&lt;use&gt;&gt; External Payment API">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-31" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;strokeColor=#000000;fontColor=#000000;fontSize=11;" target="nvYneWbz7mlvLsWHYgeW-10" value="reads / writes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-32" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=16;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=11;" value="UI Layer: renders product catalog, shopping cart and checkout screens; captures customer input and forwards requests to the Business Logic Layer via IProductService and IOrderService. Contains no business rules." vertex="1">
+          <mxGeometry height="110" width="220" x="420" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-33" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-32" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" target="nvYneWbz7mlvLsWHYgeW-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-34" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=16;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=11;" value="Manages the product catalog: create/update/delete products, track inventory levels and pricing. Exposes IProductService to the Presentation Layer and to Order Processing; delegates persistence to the Data Access Layer via IDataAccess." vertex="1">
+          <mxGeometry height="130" width="260" x="40" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-35" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-34" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" target="nvYneWbz7mlvLsWHYgeW-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-36" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=16;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=11;" value="Coordinates the order lifecycle: validates the cart, creates and tracks orders, checks product availability via IProductService, and triggers payment via IPaymentService. Exposes IOrderService to the UI." vertex="1">
+          <mxGeometry height="130" width="260" x="460" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-37" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-36" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" target="nvYneWbz7mlvLsWHYgeW-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-38" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=16;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=11;" value="Processes and validates payments and refunds. Integrates with an external payment provider (bank / card network) and logs transactions through IDataAccess. Exposes IPaymentService to Order Processing." vertex="1">
+          <mxGeometry height="130" width="260" x="1030" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-39" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-38" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" target="nvYneWbz7mlvLsWHYgeW-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-40" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=16;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;fontSize=11;" value="Implements the DAO/Repository pattern: encapsulates all SQL/ORM logic, isolating the Business Logic Layer from the physical Database. Exposes IDataAccess to Product Management, Order Processing and Payment Gateway." vertex="1">
+          <mxGeometry height="130" width="260" x="40" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="nvYneWbz7mlvLsWHYgeW-41" edge="1" parent="1" source="nvYneWbz7mlvLsWHYgeW-40" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" target="nvYneWbz7mlvLsWHYgeW-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
